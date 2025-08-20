@@ -1,0 +1,3 @@
+Rice|100 kg per hectare
+Wheat|120 kg per hectare
+Tomato|150 grams per square meter

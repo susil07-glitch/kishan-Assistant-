@@ -1,0 +1,29 @@
+
+--- Farmer Query ---
+Region: Terai
+Season: Summer
+Suggested Crop: Rice
+Planting: 4-5
+Fertilizer: Nitrozen 
+Watering: 2 times in wholes seasons
+Harvest: 2
+--------------------------- 
+
+
+--- Farmer Query ---
+Region: 0
+Season: 0
+No suggestion found.
+---------------------------
+
+--- Farmer Query ---
+Region: terai
+Season: summer
+No suggestion found.
+---------------------------
+
+--- Farmer Query ---
+Region: Terai
+Season: Summer
+No suggestion found.
+---------------------------

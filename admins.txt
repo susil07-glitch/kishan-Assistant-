@@ -1,0 +1,5 @@
+admin1 pass123
+admin2 nepaliFarm
+susil1 pass12
+shyam sy22
+ram pass22

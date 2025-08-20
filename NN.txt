@@ -1,0 +1,93 @@
+ __  ___  __       _______.     ___       __    __       ___      .__   __. 
+|  |/  / |  |     /       |    /   \     |  |  |  |     /   \     |  \ |  | 
+|  '  /  |  |    |   (----`   /  ^  \    |  |__|  |    /  ^  \    |   \|  | 
+|    <   |  |     \   \      /  /_\  \   |   __   |   /  /_\  \   |  . `  | 
+|  .  \  |  | .----)   |    /  _____  \  |  |  |  |  /  _____  \  |  |\   | 
+|__|\__\ |__| |_______/    /__/     \__\ |__|  |__| /__/     \__\ |__| \__| 
+                                                                            
+
+
+
+
+     ___           _______.     _______. __       _______.___________.    ___      .__   __. .___________.
+    /   \         /       |    /       ||  |     /       |           |   /   \     |  \ |  | |           |
+   /  ^  \       |   (----`   |   (----`|  |    |   (----`---|  |----`  /  ^  \    |   \|  | `---|  |----`
+  /  /_\  \       \   \        \   \    |  |     \   \       |  |      /  /_\  \   |  . `  |     |  |     
+ /  _____  \  .----)   |   .----)   |   |  | .----)   |      |  |     /  _____  \  |  |\   |     |  |     
+/__/     \__\ |_______/    |_______/    |__| |_______/       |__|    /__/     \__\ |__| \__|     |__|     
+                                                                                                          
+
+
+
+
+
+
+
+ In this system 
+
+   1. two mode 
+      - admin mode (Multiple admin can login 
+                     -- feature with their timeout )
+
+   2. Farmer mode 
+     -
+
+      add new  in the admin mode when password is incorrect 
+      that is exit 
+      
+          
+
+
+
+
+Rice
+Bacterial Leaf Blight
+wilting of seedlings,yellowing of leaves,water-soaked lesions
+Use certified seeds, avoid over-irrigation, and apply copper-based bactericides.
+---
+Rice
+Rice Blast
+diamond-shaped lesions on leaves,grey center with brown margin,neck rot in panicle
+Apply tricyclazole or isoprothiolane, maintain field hygiene, avoid excess nitrogen.
+---
+Rice
+Tungro Virus
+stunted growth,orange-yellow leaves,reduced tillering
+Control vector (green leafhopper), use resistant varieties, remove infected plants.
+---
+Potato
+Late Blight
+black/brown leaf lesions,white mold on leaf undersides,rapid leaf death
+Use fungicides like Mancozeb, avoid overhead irrigation, practice crop rotation.
+---
+Maize
+Downy Mildew
+chlorotic streaks on leaves,white fungal growth,stunted plants
+Use resistant varieties, treat seeds with metalaxyl, destroy infected plants.
+---
+Tomato
+Leaf Curl Virus
+upward curling leaves,stunted growth,yellowing of veins
+Control whiteflies using neem oil or imidacloprid, use resistant varieties.
+---
+Tomato
+Powdery Mildew
+white powdery spots on leaves,leaf curling and drying,reduced yield
+Spray sulfur or potassium bicarbonate, ensure good airflow, remove affected leaves.
+---
+Citrus
+Canker
+raised brown lesions on leaves,leaf drop,fruit spotting
+Apply copper sprays, prune and burn infected branches, use disease-free seedlings.
+---
+Wheat
+Rust
+reddish-orange pustules on stems and leaves,yellowing leaves,poor grain filling
+Use resistant varieties, spray with propiconazole, burn infected crop residues.
+---
+Banana
+Bunchy Top Virus
+bunchy appearance of leaves,upright narrow leaves,leaf edge curling
+Remove infected plants, control aphid vectors, plant virus-free suckers.
+---
+
